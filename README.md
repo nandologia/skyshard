@@ -68,3 +68,7 @@ Each has a worker, two front-line units, a heavy and a flyer. Flyers also help n
 | Menu | Esc or F10 |
 
 If it's slow, lower **Graphics** in the settings.
+
+## License
+
+[MIT](LICENSE): use, change and share it freely, as long as the license text stays with it.
